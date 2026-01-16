@@ -1,0 +1,1 @@
+folderi i ma i mirit ne shkolle asdreni
