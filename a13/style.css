@@ -1,0 +1,22 @@
+div{
+    width: 200px;
+    height: 200px;
+    background-color: aquamarine;
+}
+div:hover{
+    background-color: red;
+}
+p::first-letter{
+    background-color: red;
+    color: white;
+}
+/* psuesdo-elementet bejne ndryshim vetem brenda ndoni element brenda tagut */
+p::first-line {
+    background-color: blueviolet;
+}
+p::before{
+    content: "Kaoni🐵🐵"
+}
+p::after{
+    content: "Kaoni🐵🐵"
+}

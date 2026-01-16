@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            width: 200px;
+            height: 200px;
+            scale: 1;
+            animation: divi 5s infinite;
+        }
+        #heart { 
+            position: relative; 
+            width: 100px; 
+            height: 90px; 
+        } 
+
+        #heart:before, #heart:after { 
+             position: absolute; 
+              content: ""; 
+            left: 50px; 
+            top: 0; 
+            width: 50px; 
+            height: 80px; 
+            background: red; 
+            border-radius: 50px 50px 0 0; 
+            transform: rotate(-45deg); 
+            transform-origin: 0 100%; 
+            } 
+
+            #heart:after { 
+            left: 0; 
+            transform: rotate(45deg); 
+            transform-origin :100% 100%; 
+        }
+        body{
+            margin: 200px 500px;
+        }
+        @keyframes divi {
+            0%{
+                scale:0.5;
+            }
+            50%{
+                scale:1.5;
+            }
+            100%{
+                scale:0.5;
+            }
+        }
+    </style>
+</head>
+<body>
+   <div id="heart"></div>
+</body>
+</html>

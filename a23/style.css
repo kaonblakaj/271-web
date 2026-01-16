@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.dropdown {
+  width: 150px;
+  position: relative;
+  top: 30px;
+  left: 30px;
+}
+.dropdown .btn {
+  background-color: darkgray;
+  color: black;
+  font-size: 16px;
+  padding: 16px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.dropdown .link {
+  position: absolute;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  z-index: 1;
+  display: none;
+  margin-top: 15px;
+}
+.dropdown .link a {
+  display: block;
+  text-decoration: none;
+  margin-bottom: 2px;
+}
+
+.dropdown:hover .link {
+  display: block;
+}/*# sourceMappingURL=style.css.map */

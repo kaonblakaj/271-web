@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box1{
+            height: 400px;
+            width: 800px;
+            background-image:url(https://eskipaper.com/images/rainforest-wallpaper-5.jpg);
+            color: white;
+            font: italic;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            border-radius: 20px;
+        }        
+        #box2{
+            opacity: 0;
+            background-color: green;
+            height: 350px;
+            width: 800px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            transition: ease 1s;
+        }
+        #box2:hover{
+            opacity: 1;
+            transition: ease 1s;
+        }
+    </style>
+</head>
+<body>
+    <div id="box1">
+        <h1>Interactive card</h3>
+        <div id="box2">
+            <h2>More informacion</h3>
+            <p>Lorem ipsum dolor sit amet.</p>
+        </div>
+    </div>
+</body>
+</html>
